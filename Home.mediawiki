@@ -92,7 +92,6 @@ Sure, you can join the special channels "&debug", "&debug_lobby" and "&debug_irc
 
 ==Is the source code available? What is the license?==
 
-The IRC bridge source code is available here under GPL v3 license:
-https://github.com/Yaribz/SpringIrcBridge
+The IRC bridge source code is available [https://github.com/Yaribz/SpringIrcBridge here] under GPL v3 license.
 
 [[Category: Lobby]]
