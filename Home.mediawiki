@@ -56,7 +56,7 @@ For battles:
 In IRC world, user masks are used to identify clients.
 Standard format is "<nick>!<ident>@<host>", where <nick> is the nickname of the client (as seen on screen during chat), <ident> is the username (as provided by the client), and <host> is the actual hostname or IP address of the client.
 
-When using Spring IRC bridge, <ident> is replaced by "<countryCode>_<cpuSpeed>" where <countryCode> is the country code on 2 letters, and <cpuSpeed> is the CPU speed provided by the client. And <host> is replaced by "<accountId>.taspringmaster.clan-sy.com", where <accountId> is the account identifier (which doesn't change when users renames).
+When using Spring IRC bridge, <ident> is replaced by <countryCode>, which is the country code on 2 letters. And <host> is replaced by "<accountId>.taspringmaster.clan-sy.com", where <accountId> is the account identifier (which doesn't change when users renames).
 
 That way, IRC client functionalities which rely on IRC user masks (ignore, highlights etc.) still work reliably.
 
